@@ -1,11 +1,12 @@
 # Set severity to 'gentle' and then try stern. If we achieve 'harsh' the code is good enough.
 #5:gentle;4:stern;3:harsh
 severity  = harsh
+# Keep author tests independent of extra policy bundles installed locally.
+theme     = core
 #only      = 1
 #force     = 1
 #verbose   = 11
 top       = 50
-#theme     = (pbp and security and bugs and maintenance and complexity and security)
 #include   = NamingConventions ClassHierarchies
 #exclude   = Variables  Modules::RequirePackage
 #criticism-fatal = 1
